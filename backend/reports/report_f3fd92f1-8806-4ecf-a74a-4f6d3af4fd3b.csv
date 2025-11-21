@@ -1,0 +1,34 @@
+ROAD SAFETY AUDIT REPORT - IRC:SP:88
+Audit Name,Abhishek Kumar Ojha
+Location,mUMBAI
+Date,2025-11-21
+Total Detections,3
+
+IRC:SP:88 TABLE 7.5 - SAFETY AUDIT CHECKLIST
+Category,Checklist Item,Status,Comments,Recommendation,Priority
+Geometric Design,Adequacy of sight distance at curves,NA,,,High
+Geometric Design,Adequacy of horizontal curve radius,NA,,,High
+Geometric Design,Adequacy of super-elevation,NA,,,Medium
+Geometric Design,Adequacy of transition curves,NA,,,Medium
+Pavement & Surface,Pavement condition and maintenance,No,Detected Pothole with 77.0% confidence,Immediate repair required for Pothole,High
+Pavement & Surface,Skid resistance of pavement surface,NA,,,High
+Pavement & Surface,Presence of potholes and cracks,No,Detected Pothole with 77.0% confidence,Immediate repair required for Pothole,High
+Road Furniture & Signs,Adequacy of road signs,NA,,,Medium
+Road Furniture & Signs,Adequacy of road markings,NA,,,Medium
+Road Furniture & Signs,Presence of guard rails/barriers,No,Damaged guard rail detected,Repair/replace guard rails immediately,High
+Road Furniture & Signs,Adequacy of street lighting,NA,,,Medium
+Drainage & Shoulders,Adequacy of drainage system,No,Drainage issue detected,Clean and maintain drainage system,High
+Drainage & Shoulders,Condition of shoulders,NA,,,Medium
+Drainage & Shoulders,Side slope stability,NA,,,High
+Intersections,Visibility at intersections,NA,,,High
+Intersections,Traffic control at intersections,NA,,,High
+Intersections,Pedestrian crossing facilities,NA,,,Medium
+Safety Features,Clear zone from edge of carriageway,NA,,,High
+Safety Features,Treatment of roadside hazards,NA,,,High
+Safety Features,Provision for vulnerable road users,NA,,,Medium
+
+DETECTION DETAILS
+Detection Type,Severity,Confidence,Latitude,Longitude,Timestamp
+Damaged Guard Rail,Medium,95%,19.059278720286954,70.79960758708934,2025-11-21T17:28:48.260577+00:00
+Pothole,High,77%,19.060604431811512,70.80039628585263,2025-11-21T17:28:48.260604+00:00
+Drainage Issue,Low,75%,19.059428592935685,70.79950894765341,2025-11-21T17:28:48.260619+00:00
