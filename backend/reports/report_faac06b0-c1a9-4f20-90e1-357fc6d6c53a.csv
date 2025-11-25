@@ -1,0 +1,32 @@
+ROAD SAFETY AUDIT REPORT - IRC:SP:88
+Audit Name,Pot Holes
+Location,Mumbai
+Date,2025-11-21
+Total Detections,1
+
+IRC:SP:88 TABLE 7.5 - SAFETY AUDIT CHECKLIST
+Category,Checklist Item,Status,Comments,Recommendation,Priority
+Geometric Design,Adequacy of sight distance at curves,NA,,,High
+Geometric Design,Adequacy of horizontal curve radius,NA,,,High
+Geometric Design,Adequacy of super-elevation,NA,,,Medium
+Geometric Design,Adequacy of transition curves,NA,,,Medium
+Pavement & Surface,Pavement condition and maintenance,NA,,,High
+Pavement & Surface,Skid resistance of pavement surface,NA,,,High
+Pavement & Surface,Presence of potholes and cracks,NA,,,High
+Road Furniture & Signs,Adequacy of road signs,No,Missing or damaged sign detected,Install/replace road signage as per IRC standards,Medium
+Road Furniture & Signs,Adequacy of road markings,NA,,,Medium
+Road Furniture & Signs,Presence of guard rails/barriers,NA,,,High
+Road Furniture & Signs,Adequacy of street lighting,NA,,,Medium
+Drainage & Shoulders,Adequacy of drainage system,NA,,,High
+Drainage & Shoulders,Condition of shoulders,NA,,,Medium
+Drainage & Shoulders,Side slope stability,NA,,,High
+Intersections,Visibility at intersections,NA,,,High
+Intersections,Traffic control at intersections,NA,,,High
+Intersections,Pedestrian crossing facilities,NA,,,Medium
+Safety Features,Clear zone from edge of carriageway,NA,,,High
+Safety Features,Treatment of roadside hazards,NA,,,High
+Safety Features,Provision for vulnerable road users,NA,,,Medium
+
+DETECTION DETAILS
+Detection Type,Severity,Confidence,Latitude,Longitude,Timestamp
+Missing Sign,Medium,88%,19.060279132965643,69.86934605226612,2025-11-21T17:45:46.390575+00:00
